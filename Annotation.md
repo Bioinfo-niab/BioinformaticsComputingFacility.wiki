@@ -1,9 +1,9 @@
 ### InterPro
 InterPro is a database which integrates together predictive information about proteins' function from a number of partner resources, giving an overview of the families that a protein belongs to and the domains and sites it contains
 
-### InterProScan input file: FASTA file format.
-> seq1 Description of seq1.
-MPIGSKERPTFFEIFKTRCNKADLGPISLNWFEELSSEAPPYNSEPAEESEHKNNNYEPN
+### InterProScan input file: FASTA file format
+ '>seq1 Description of seq1.<br>
+ MPIGSKERPTFFEIFKTRCNKADLGPISLNWFEELSSEAPPYNSEPAEESEHKNNNYEPN
 
 ```
 # How to run interpro at NIAB server
