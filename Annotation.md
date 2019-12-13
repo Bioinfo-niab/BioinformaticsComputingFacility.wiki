@@ -1,15 +1,20 @@
 ## 1. Blast similarity search
 
 ### Make blast database for similarity search
+```
 makeblastdb -in name_of_fasta_seq -input_type fasta -dbtype nucl -out name_of_output -parse_seqids
 makeblastdb -in uniprot_sprot.fasta -input_type fasta -dbtype prot -out swisport -parse_seqids
+```
 
 ### blast similarity search
+```
 nice -n 1 blastn -query longest_orfs.fn -db /Database/Nr  -max_target_seqs 1 -outfmt 6 -evalue 1e-05 -num_threads 2 > blastn.outfmt6
+```
 
 ### For descriptive blast
+```
 nice -n 1 blastp -query longest_orfs.pep -db /Database/Nr -evalue 1e-05 -num_threads 2 -num_descriptions 10 -num_alignments 10 -out longest_orfs.blastp
-
+```
 
 
 ## 2. InterPro
