@@ -1,5 +1,5 @@
 <p align="center">
-<h2> Welcome to Bioinformatics Computing facility of NIAB <br> 
+<h2> Welcome to Bioinformatics Computing Facility of NIAB <br> 
 </p> 
 <br>
 <br>
