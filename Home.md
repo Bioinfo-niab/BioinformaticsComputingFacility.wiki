@@ -11,9 +11,7 @@
 ### Please feel free to contact:
 
 **For login account/resources allocation/backup: sarwar@niab.org.in <br>**
-
 **Help or assistance for the execution of pipeline/project : shailesh.sharma@niab.org.in, sandeep@niab.org <br>**
-
 **For the long-term computing resources: ravigandham@niab.org.in <br>**
 
 
