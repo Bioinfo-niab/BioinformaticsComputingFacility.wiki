@@ -3,11 +3,23 @@
 </p> 
 <br>
 <br>
+<br>
 
 [[https://github.com/bioinfokushwaha/Workshop/blob/master/Image/server.jpg]]
 <br>
 <br>
 
+```
+Server software and hardware information:
+Linux server1 4.15.0-66-generic #75-Ubuntu SMP Tue Oct 1 05:24:09 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
+
+CPU information:
+Architecture: x86_64
+CPU op-mode(s): 32-bit, 64-bit
+number of CPU(s): 96
+
+Available memory: 768 GB
+```
 
 ### Please feel free to contact:
 
