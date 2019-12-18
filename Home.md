@@ -11,7 +11,7 @@
 
 ```
 Server software and hardware information:
-Linux server1 4.15.0-66-generic #75-Ubuntu SMP Tue Oct 1 05:24:09 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
+Linux server1 4.15.0-66-generic #75-Ubuntu SMP x86_64 x86_64 x86_64 GNU/Linux
 
 CPU information:
 Architecture: x86_64
