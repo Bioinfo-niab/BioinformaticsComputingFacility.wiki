@@ -10,13 +10,9 @@
 <br>
 
 ```
-Server software and hardware information:
-Linux server1 4.15.0-66-generic #75-Ubuntu SMP x86_64 x86_64 x86_64 GNU/Linux
+Server software and hardware information: Linux 4.15.0-66-generic Ubuntu 18.04 SMP x86_64 x86_64 x86_64 GNU/Linux
 
-CPU information:
-Architecture: x86_64
-CPU op-mode(s): 32-bit, 64-bit
-number of CPU(s): 96
+CPU information: Architecture: x86_64, number of CPU(s): 96
 
 Available memory: 768 GB
 ```
