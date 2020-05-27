@@ -1,4 +1,4 @@
-### Common Use of vcftools
+### Common filtering of VCF file by using vcftools
 
 1. Output allele frequency for all sites in the input vcf file from chromosome 1
 
@@ -24,3 +24,19 @@
 6. Output nucleotide diversity at a list of positions
 
    zcat input_file.vcf.gz | vcftools --vcf - --site-pi --positions SNP_list.txt --out nucleotide_diversity
+7. to select Bi allelic alleles
+   vcftools --vcf final_OnlySNP.recode.vcf --min-alleles 2 --max-alleles 2 --recode --out final_biallelicSNP
+
+
+
+#### GENOTYPE VALUE FILTERING  
+```
+         --min-meanDP : Includes only sites with mean depth values (all included individuals) greater than/equal 
+         --max-meanDP : Similar
+         --hwe : Assesses sites for Hardy-Weinberg Equilibrium using an exact test. Sites with a p-value below  
+                 the threshold defined by this option are taken to be out of HWE, and therefore excluded.
+         --max-missing: Exclude  sites  on  the  basis of the proportion of missing data (between 0 and 1) where     
+                        0 allows sites that are completely missing and 1 indicates no missing data allowed.
+         --max-missing-count: Exclude sites with more than this number of missing genotypes over all individuals.
+         --phased: Excludes all sites that contain unphased genotypes.
+```
